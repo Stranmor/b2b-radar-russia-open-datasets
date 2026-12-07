@@ -25,3 +25,6 @@
 
 ---
 *Данные собраны из открытых публичных источников. Используйте в соответствии с законодательством РФ.*
+
+### Новые датасеты
+- [60 автосервисов Москвы](./datasets/avtoservis-moskva-60/) — 60 действующих СТО, выручка ФНС 997,8 млн ₽ ([веб-витрина](https://stranmor.com/b2b-radar/showcase/avtoservis-moskva-60/), [собрать свою нишу](https://t.me/b2b_radar_ru_bot?start=src_showcase_auto_gh))
